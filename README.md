@@ -10,7 +10,7 @@ Each app or project has its own folder, with a README that explains what it does
 
 | Folder | What it is |
 |---|---|
-| *(coming soon)* | |
+| [AcrobatPatchCacheRepair](AcrobatPatchCacheRepair) | Intune Remediation that fixes Acrobat update Error 1646 by restoring missing cached patches to `C:\Windows\Installer` |
 
 ## How the scripts are written
 
