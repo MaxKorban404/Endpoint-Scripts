@@ -1,0 +1,32 @@
+# Endpoint-Scripts .gitignore
+# Blocks exports, logs, and vendor binaries so environment data never reaches this public repo.
+# To publish a blocked file on purpose (for example, a sample input), use: git add -f <file>
+
+# Data exports and inputs
+*.csv
+*.txt
+*.xlsx
+*.xls
+*.json
+Exports/
+
+# Logs
+*.log
+Logs/
+
+# Packaging output and vendor files
+*.intunewin
+*.msi
+*.msp
+*.exe
+*.zip
+*.cab
+intunepackage/
+download/
+
+# Backups and editor files
+*.bak
+*.tmp
+.vscode/
+Thumbs.db
+desktop.ini
